@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 140" role="img" aria-label="Logo PT Graha Mitra Gita Lestarindo">
+  <rect width="220" height="140" rx="16" fill="#ffffff"/>
+  <g transform="translate(76, 14)">
+    <rect x="0" y="0" width="28" height="28" rx="4" fill="#183e50"/>
+    <rect x="34" y="0" width="28" height="28" rx="4" fill="#28576b"/>
+    <rect x="0" y="34" width="28" height="28" rx="4" fill="#28576b"/>
+    <rect x="34" y="34" width="28" height="28" rx="4" fill="#6b7757"/>
+    <path d="M9 14h10M14 9v10" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M41 48l7-7 7 7" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+  <text x="110" y="102" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" letter-spacing="2" fill="#183e50">GMGL</text>
+  <text x="110" y="120" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.2" font-weight="700" letter-spacing="0.8" fill="#506477">PT GRAHA MITRA GITA LESTARINDO</text>
+</svg>

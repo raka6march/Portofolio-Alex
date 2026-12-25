@@ -1,0 +1,151 @@
+\documentclass[a4paper,10pt]{article}
+
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+  \usepackage[T1]{fontenc}
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\usepackage{lmodern}
+\usepackage[a4paper, top=1.0cm, bottom=1.0cm, left=1.4cm, right=1.4cm]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0pt}
+
+% Format judul setiap bagian (ATS-friendly)
+\titleformat{\section}{
+  \vspace{-5pt}\bfseries\large\uppercase
+}{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
+
+% Makro bantu untuk kerapian layout
+\newcommand{\resumeItem}[1]{
+  \item\small{#1 \vspace{-1pt}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \small #2 \\
+      \textit{\small #3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0pt, label={}, itemsep=2.5pt, topsep=2pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=14pt, itemsep=1pt, topsep=2pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
+
+\begin{document}
+
+% ==================== HEADER ====================
+\begin{center}
+  {\LARGE \textbf{ALEXANDER PUTRA REYVAN HIDAYAT}} \\[3pt]
+  \small
+  Mojokerto, Jawa Timur \ $|$ \
+  \href{tel:+6285733105768}{0857-3310-5768} \ $|$ \
+  \href{mailto:aprh3213@gmail.com}{aprh3213@gmail.com} \\
+  \small
+  Ngaglik Gotong Royong No. 3, Mojokerto \ $|$ \
+  Bersertifikat Satpam Gada Pratama (Polda Jawa Timur)
+\end{center}
+\vspace{-6pt}
+
+% ==================== RINGKASAN PROFESIONAL ====================
+\section{Ringkasan Profesional}
+\small
+Lulusan SMA Budi Utomo Perak (Jurusan IPS) dan Pondok Pesantren Gading Mangu yang telah bersertifikasi \textbf{Satuan Pengamanan Kualifikasi Gada Pratama} dari Polda Jawa Timur serta tersertifikasi sebagai \textbf{Muballigh} dari Pondok Pesantren Wali Barokah Kediri. Berpengalaman sebagai Petugas Keamanan di lingkungan industri manufaktur (PT Graha Mitra Gita Lestarindo) dan tenaga pendidik non-formal (TPQ). Memiliki kedisiplinan tinggi, integritas, ketelitian dalam pengawasan, manajemen waktu yang baik, serta mampu bekerja secara individu maupun dalam tim.
+
+% ==================== INFORMASI TAMBAHAN ====================
+\section{Informasi Tambahan}
+\begin{itemize}[leftmargin=0pt, label={}, itemsep=1pt, topsep=2pt]
+  \item\small{\textbf{Tempat, Tanggal Lahir:} Mojokerto, 16 Februari 2004 \ $|$ \ \textbf{Jenis Kelamin:} Laki-laki \ $|$ \ \textbf{Status:} Belum Menikah \ $|$ \ \textbf{Kewarganegaraan:} Indonesia}
+\end{itemize}
+
+% ==================== PENGALAMAN KERJA ====================
+\section{Pengalaman Kerja}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Petugas Keamanan (Satpam)}{Mojokerto, Jawa Timur}
+    {PT Graha Mitra Gita Lestarindo (Pabrik Keramik)}{Mei 2025 -- Sekarang}
+    \resumeItemListStart
+      \resumeItem{Melaksanakan pengawasan dan patroli rutin di seluruh area pabrik untuk menjaga keamanan aset, fasilitas, serta keselamatan lingkungan kerja.}
+      \resumeItem{Menjaga ketertiban operasional, menegakkan prosedur keamanan, serta melakukan pencegahan dini terhadap potensi gangguan di area kerja.}
+      \resumeItem{Menjalankan tugas jaga dengan tingkat ketelitian, kesiapsiagaan, dan konsistensi tinggi sesuai jadwal kerja.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Tenaga Pendidik (Guru) TPQ}{Mojokerto, Jawa Timur}
+    {Taman Pendidikan Al-Qur'an (TPQ)}{September 2022 -- Januari 2023}
+    \resumeItemListStart
+      \resumeItem{Melaksanakan kegiatan belajar mengajar membaca Al-Qur'an secara rutin bagi peserta didik usia anak-anak.}
+      \resumeItem{Membimbing pemahaman dasar-dasar ilmu agama Islam, pembiasaan akhlak mulia, dan kedisiplinan ibadah sehari-hari.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+% ==================== SERTIFIKASI & PELATIHAN ====================
+\section{Sertifikasi \& Pelatihan}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Pelatihan Satuan Pengamanan (Satpam) Kualifikasi Gada Pratama}{April 2025}
+    {Kepolisian Daerah (Polda) Jawa Timur -- PT Global Securindo Utama, Surabaya}{No. IJ/2394/IV/2025}
+    \resumeItemListStart
+      \resumeItem{Lulus pendidikan dan pelatihan dasar satuan pengamanan resmi Polri (15--28 April 2025) yang mencakup prosedur pengamanan, patroli, kedisiplinan, dan penanganan situasi darurat.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Pembinaan Calon Muballigh-Muballighot Tingkat Lanjutan Atas}{Agustus 2022}
+    {Pondok Pesantren Wali Barokah, Kediri}{No. 0047/MT-148325/VII/2022}
+    \resumeItemListStart
+      \resumeItem{Menyelesaikan pengajian Al-Qur'an dan Al-Hadits serta dinyatakan lulus tes akhir muballigh-muballighot (Surat Tanda Tamat Belajar diterbitkan 7 Agustus 2022).}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+% ==================== PENDIDIKAN ====================
+\section{Pendidikan}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {SMA Budi Utomo Perak}{Jombang, Jawa Timur}
+    {Jurusan Ilmu Pengetahuan Sosial (IPS)}{2019 -- 2022}
+    \resumeItemListStart
+      \resumeItem{Menyelesaikan pendidikan menengah atas jurusan IPS sambil mengasah kemandirian, tanggung jawab, serta kemampuan komunikasi dan interaksi sosial.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {SMP Budi Utomo Perak}{Jombang, Jawa Timur}
+    {Pendidikan Menengah Pertama}{2016 -- 2019}
+    \resumeItemListStart
+      \resumeItem{Membentuk fondasi kedisiplinan, kemandirian, serta etika belajar dan kerja sama di lingkungan sekolah berasrama.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Pondok Pesantren Gading Mangu}{Jombang, Jawa Timur}
+    {Pendidikan Pesantren / Asrama}{2016 -- 2022}
+    \resumeItemListStart
+      \resumeItem{Menempuh pendidikan pesantren yang terintegrasi satu atap bersama SMP dan SMA Budi Utomo Perak selama 6 tahun, mendalami nilai keagamaan, manajemen waktu, dan etika bermasyarakat.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+% ==================== KEAHLIAN & KOMPETENSI ====================
+\section{Keahlian \& Kompetensi}
+\begin{itemize}[leftmargin=0pt, label={}, itemsep=2pt, topsep=2pt]
+  \item\small{\textbf{Keamanan \& Operasional:} Pengamanan Area Kerja (Kualifikasi Gada Pratama), Patroli \& Pengawasan Lingkungan, Penegakan Ketertiban \& SOP, Pencegahan Gangguan Operasional.}
+  \item\small{\textbf{Pendidikan \& Keagamaan:} Pengajaran Al-Qur'an \& Dasar Agama Islam (TPQ), Pembinaan Keagamaan (Muballigh), Komunikasi Efektif.}
+  \item\small{\textbf{Soft Skills:} Kedisiplinan \& Integritas Tinggi, Tanggung Jawab, Manajemen Waktu, Ketelitian \& Konsistensi Kerja, Kerja Sama Tim \& Individu.}
+  \item\small{\textbf{Bahasa:} Bahasa Indonesia (Aktif), Bahasa Inggris (Dasar).}
+\end{itemize}
+
+\end{document}

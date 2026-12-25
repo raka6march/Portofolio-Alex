@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 140" role="img" aria-label="Logo Taman Pendidikan Al-Qur'an (TPQ)">
+  <rect width="220" height="140" rx="16" fill="#ffffff"/>
+  <g transform="translate(65, 16)" fill="none" stroke="#28576b" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M45 20c-12-7-26-7-36-2v44c10-5 24-5 36 2 12-7 26-7 36-2V18c-10-5-24-5-36 2z" fill="#e8f0f0"/>
+    <path d="M45 20v44"/>
+    <path d="M51 3a11 11 0 1 0 9 15 9 9 0 1 1-9-15z" fill="#6b7757" stroke="#6b7757" stroke-width="1.5"/>
+  </g>
+  <text x="110" y="104" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" letter-spacing="2" fill="#183e50">TPQ</text>
+  <text x="110" y="121" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="700" letter-spacing="0.7" fill="#506477">TAMAN PENDIDIKAN AL-QUR'AN</text>
+</svg>
