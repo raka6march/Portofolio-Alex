@@ -19,6 +19,7 @@ Buka `BUKA PORTOFOLIO.html` atau `dist/index.html` di browser, atau jalankan ser
 
 ## Deploy di Netlify
 
+Live Website: `https://alexanderaprh.netlify.app`
 Repository GitHub: `https://github.com/raka6march/Portofolio-Alex`
 
 Hubungkan repository ini ke Netlify pada branch `main`. `netlify.toml` sudah mengatur `publish = "dist"` tanpa perlu build command.
